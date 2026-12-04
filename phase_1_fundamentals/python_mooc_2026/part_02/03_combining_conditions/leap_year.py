@@ -9,16 +9,33 @@
 # 2011 -> That year is not a leap year.
 # 2020 -> That year is a leap year.
 # 1800 -> That year is not a leap year.
-#Yes, this is a universal logic rule called "Specificity Ordering" (or Most Specific to Most General): whenever a smaller group fits completely inside a larger group, you must check the smallest, strictest condition first.
-#
-#The Master Rule
 
-#Before ordering any set of conditions, ask yourself: "Does Condition A automatically qualify for Condition B?"
-#• If yes (like how every number divisible by 400 is automatically divisible by 100), Condition A must go first.
+#Solution:
 
-#The 3-Step Formula for Any Problem
+#Conditions to be met to be a leap year:
+# 1. Divide Evenly by 400 .
+# once condition 1 is passed only then go to second one
+# 2.Divide by 100 =
+# If evenly divide its not a leap year stop . !
+# if not evenly divided it can continue :
+#3.divide by 4
+# if evenly divided its a leap year
+#if not its not a leap year
 
-#Whenever you have multiple conditions, follow this checklist to get the order right every time:
-#1. Find the overlaps: Look for numbers or categories that fit into more than one rule (like 2000, 95, or 15).
-#2. Rank by rarity (Exceptions first): Put the rarest, strictest, or highest-priority condition at the very top.
-#3. End with the "Catch-All": Put your broadest default rule at the very bottom (the else statement).
+given_year = int(input("Please type in a year:"))
+
+if given_year % 400 == 0:
+    print("That year is a leap year.")
+elif given_year % 100 != 0:
+
+    if given_year % 4 == 0:
+      print("That year is a leap year.")
+    else:
+     print("That year is not a leap year.")
+
+
+else:
+     print("That year is not a leap year.")
+
+
+
