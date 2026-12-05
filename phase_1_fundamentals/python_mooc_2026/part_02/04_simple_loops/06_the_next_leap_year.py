@@ -14,10 +14,6 @@
 given_year = int(input("Year:"))
 leap_year = given_year
 
-# s_given_year = given_year
-# s_given_year +=1
-# print(f"{s_given_year} is sgivenyear and {given_year}")
-# print(f"{given_year} give_year before loop")
 while True:
     leap_year  += 1
     if leap_year % 400 == 0 or leap_year % 100 != 0 and leap_year % 4 == 0 :
