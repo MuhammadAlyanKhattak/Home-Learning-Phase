@@ -19,18 +19,9 @@ leap_year = given_year
 # print(f"{s_given_year} is sgivenyear and {given_year}")
 # print(f"{given_year} give_year before loop")
 while True:
-
-    if given_year % 400 == 0 or given_year %  100 != 0  and given_year % 4 == 0 :
-         leap_year += 1
-         if leap_year % 400 == 0 or leap_year %  100 != 0  and leap_year % 4 == 0 :
-            print(f"The next leap year after {given_year} is {leap_year}")
-            break
-    else:
-        leap_year += 1
-        if leap_year % 400 == 0 or leap_year %  100 != 0  and leap_year % 4 == 0 :
-            print(f"The next leap year after {given_year} is {leap_year}")
-            break
-
-
+    leap_year  += 1
+    if leap_year % 400 == 0 or leap_year % 100 != 0 and leap_year % 4 == 0 :
+        print(f"The next leap year after {given_year} is {leap_year}")
+        break
 
 
