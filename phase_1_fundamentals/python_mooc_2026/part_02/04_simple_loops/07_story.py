@@ -44,4 +44,3 @@ while True :
     # if two words wrote same twice ina  row
 
 
-
