@@ -1,4 +1,7 @@
-a = 1
-while a < 5:
-  print(a)
-  a += 1
+n = 10 # number of layers in the pyramid
+row = "*"
+
+while n > 0 :
+    print(" " * n + row)
+    row = row + "**"
+    n =  n -  1
