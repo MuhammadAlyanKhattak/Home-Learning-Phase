@@ -39,9 +39,11 @@
 # end = word[29] + "*"
 # start = word[0] + "*"
 
+input_string = "perpendicular"
 
-user_output = ""
-print(user_output)
-
-
-# print(word)
+while True:
+    substring = input("What are you looking for? ")
+    if substring in input_string:
+        print("Found it")
+    else:
+        print("Not found")
