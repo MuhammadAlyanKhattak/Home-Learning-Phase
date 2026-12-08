@@ -21,12 +21,27 @@
 
 
 
-input_string = input("Please type in a string: ")
-# input_string = "mango"
-print("First character: " + input_string[0])
-# print("Last character: " + input_string[len(input_string) - 1])
-print("Last character: " + input_string[-1])
+# input_string = input("Please type in a string: ")
+# # input_string = "mango"
+# print("First character: " + input_string[0])
+# # print("Last character: " + input_string[len(input_string) - 1])
+# print("Last character: " + input_string[-1])
 
 
 # python solves inner math first so = []
 # input_string[5]
+
+
+
+# word = ["python"]
+# if word < 28 :
+
+# end = word[29] + "*"
+# start = word[0] + "*"
+
+
+user_output = ""
+print(user_output)
+
+
+# print(word)
