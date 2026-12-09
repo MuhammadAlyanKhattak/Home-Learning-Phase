@@ -39,11 +39,24 @@
 # end = word[29] + "*"
 # start = word[0] + "*"
 
-input_string = "perpendicular"
+# input_string = "perpendicular"
 
+# while True:
+#     substring = input("What are you looking for? ")
+#     if substring in input_string:
+#         print("Found it")
+#     else:
+#         print("Not found")
+
+
+
+word = input("Word: ")
+character = input("Character: ")
 while True:
-    substring = input("What are you looking for? ")
-    if substring in input_string:
-        print("Found it")
-    else:
-        print("Not found")
+    if len(word) == 0:
+        break
+    print(word)
+    character = word[0]
+    print(character)
+    word = word[1:]
+
