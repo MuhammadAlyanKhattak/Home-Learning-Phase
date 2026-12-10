@@ -37,7 +37,7 @@
 
 
 # to loop thru each character
-word = input("Please type in a word:")
+word = input("Please type in a word: ")
 character = input("Please type in a character: ")
 current_word = word[0]
 character_position_in_word =  word.find(character)
