@@ -14,10 +14,11 @@
 # Solution :
 # Write your solution here
 def hash_square(length) :
-    count = 1
-    sign 
-    while True :
-        print()
+    count = 0
+    sign = "#" * length
+    while count < length :
+        print(sign)
+        count += 1
 # You can test your function by calling it within the following block
 if __name__ == "__main__":
     hash_square(5)
