@@ -18,7 +18,7 @@
 # Solution :
 def first_character(text):
 # write your code here
-    text = text[0]
+    text = textp[0]
     print(text)
 #
 # testing the function:
