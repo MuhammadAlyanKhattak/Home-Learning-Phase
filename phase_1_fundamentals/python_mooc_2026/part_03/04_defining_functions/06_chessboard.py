@@ -21,15 +21,12 @@ def chessboard(length):
     while rows_word < length :
         rows_word = rows_word + 1
         rounds = 0
-        character_check = 0
         while rounds <  length and loop_taken == 1  :
             print(one , end = "")
             rounds = rounds + 1
-            character_check += 1
             if rounds < length :
                 print(zero , end = "")
                 rounds = rounds + 1
-                character_check += 1
             if rounds == length :
                 print()
                 loop_taken = 1 + 1
@@ -40,7 +37,6 @@ def chessboard(length):
                     if rounds < length :
                         print(one , end = "")
                         rounds = rounds + 1
-                    character_check += 1
                     if rounds == length :
                         print()
                         loop_taken = 2 - 1
