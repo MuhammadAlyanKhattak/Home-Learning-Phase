@@ -1,9 +1,8 @@
-def greet(name):
-    print("Hello there,", name)
+n = 10 # number of layers in the pyramid
+row = "*"
 
-def greet_many_times(name, times):
-    while times > 0:
-        greet(name)
-        times -= 1
+while n > 0:
+    print(" " * n + row)
+    row += "**"
+    n -= 1
 
-greet_many_times("Emily", 3)
