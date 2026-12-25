@@ -1,37 +1,23 @@
-def first_word(sentence) :
-    index_position = 0
-    while sentence[index_position] != " " :
-        # +1 into index and keep going until u stop at " "
-        current_index =  sentence[:index_position]
-        index_position += 1
-        current_index =  sentence[:index_position]
-    #  index_position has the value which is the space " " (4) , so i can need to continue with index_position and stop when index_position != " "
+# Write your solution here
+loop_number = 1
+user_list = []
+print(f"The list is now {user_list}")
+user_input = (input("a(d)d, (r)emove or e(x)it:"))
+add_number = 1
+while True:
 
-    return current_index
-
-
-
-
-
-def second_word(sentence):
-    index_position  = len(first_word(sentence))
-    og_index_position = len(first_word(sentence))
-    while sentence[index_position] == " ":
-        index_position += 1
-        og_index_position += 1
-    while sentence[index_position] != " " :
-    # when i run   len(first_word(sentence)) it have to do the function again and take the len which is 4
-        current_index = sentence[og_index_position:index_position]
-        index_position += 1
-        current_index = sentence[og_index_position:index_position]
-    return current_index
-if __name__ == "__main__":
-     sentence = "it was a dark and stormy python"
-     print(first_word(sentence)[1])
-    #  print(second_word(sentence))
-
-
-
-
+    while user_input == "d" :
+        user_list.append(add_number)
+        print(f"The list is now {user_list}")
+        add_number += 1
+        user_input = (input("a(d)d, (r)emove or e(x)it:"))
+    while user_input == "r" :
+        user_list.pop(-1)
+        add_number = add_number - 1
+        print(f"The list is now {user_list}")
+        user_input = (input("a(d)d, (r)emove or e(x)it:"))
+    if user_input == "x":
+        print("Bye!")
+        break
 
 
