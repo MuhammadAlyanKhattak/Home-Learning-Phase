@@ -1,23 +1,25 @@
-# Write your solution here
-loop_number = 1
-user_list = []
-print(f"The list is now {user_list}")
-user_input = (input("a(d)d, (r)emove or e(x)it:"))
-add_number = 1
-while True:
 
-    while user_input == "d" :
-        user_list.append(add_number)
-        print(f"The list is now {user_list}")
-        add_number += 1
-        user_input = (input("a(d)d, (r)emove or e(x)it:"))
-    while user_input == "r" :
-        user_list.pop(-1)
-        add_number = add_number - 1
-        print(f"The list is now {user_list}")
-        user_input = (input("a(d)d, (r)emove or e(x)it:"))
-    if user_input == "x":
-        print("Bye!")
+loop_count = 0
+same_word = 0
+word_list = []
+while True  :
+    word = input("Word:")
+    current_word = word
+    word_list.append(word)
+    word_list_length = len(word_list) - 1
+    loop_count = 0
+    same_word = 0
+
+
+    while   loop_count <= word_list_length :
+        if word == word_list[loop_count] :
+            same_word +=1
+        loop_count += 1
+
+    if same_word > 1 :
+        print(f"You typed in {word_list_length} different words")
         break
+
+
 
 
