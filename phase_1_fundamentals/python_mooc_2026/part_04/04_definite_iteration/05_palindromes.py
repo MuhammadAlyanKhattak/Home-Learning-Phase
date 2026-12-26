@@ -1,3 +1,18 @@
+# Programming Exercise: Palindromes
+# University of Helsinki Python MOOC
+#
+# Task:
+# Define palindromes(text) returning True if text reads the same forwards and
+# backwards, and run a main loop asking for words until a palindrome is entered
+# (no main guard).
+#
+# Sample output:
+# "python"         -> that wasn't a palindrome
+# "java"           -> that wasn't a palindrome
+# "oddoreven"      -> that wasn't a palindrome
+# "neveroddoreven" -> neveroddoreven is a palindrome!
+
+
 # Thought Process :
 # how to opposite a variable character format >?
 
