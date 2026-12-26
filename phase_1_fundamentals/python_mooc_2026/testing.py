@@ -1,21 +1,51 @@
 # Write your solution here
-#  both lists  will have the same number of items.
-def list_sum(a,b):
-    index_count = 0
-    length = len(a)
-    user_list = []
-    while index_count < length:
-        total = a[index_count] + b[index_count]
-        index_count +=1
-        user_list.append(total)
+# Thought Process :
+# to only get out unique number i have to take ina  loop and see if a value present > 1 time then store it in a list and return it
+# Role of each variable
+# og_len_list  == is for the original len list so our comparing_single_number dont exceed the actual total number and stop when needed
+def distinct_numbers(my_list) :
+
+    len_my_list = len(my_list)
+    index_position = 0
+    my_list_index = my_list[index_position]
+    same_word = 0
+    comparing_single_number = 0
+    comparing_number =  my_list[comparing_single_number]
 
 
-    return user_list
+    while True :
+        # this is the loop that will go thru each number in the list
+        # i would need a loop that store values and if same_value > 1 it return the value onto a list that will be return to function
+        while index_position < len_my_list:
+            if comparing_number == my_list_index :
+                same_word += 1
+            index_position +=  1
+            if index_position < len_my_list :
+                my_list_index = my_list[index_position]
+
+
+
+            if same_word > 1  :
+                index_position = index_position - 1
+                del my_list[index_position]
+                comparing_single_number +=  1
+                if comparing_single_number <  len_my_list :
+                    comparing_number =  my_list[comparing_single_number]
+                    index_position = 0
+                    my_list_index =  my_list[index_position]
+                    same_word =  0
+                    len_my_list = len(my_list)
+                if comparing_single_number >= len_my_list :
+                    index_position +=  1
+
+            # elif same_word <= 1 :
+        ordered = sorted(my_list)
+        return ordered
+
+
+
 
 
 if __name__ == "__main__":
-    a = [1, 2, 3]
-    b = [7, 8, 9]
-    print(list_sum(a, b)) # [8, 10, 12]
-
-
+    my_list = [3, 2, 1, 3, 2, 1, 3, 2, 1]
+    print(distinct_numbers(my_list)) # [1, 2, 3]
